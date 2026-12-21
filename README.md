@@ -21,10 +21,10 @@ I'm looking for a curricular internship in genomics, omics data analysis or biom
 
 ## Coursework (group projects, FCUP)
 
-- [Heart murmur detection](https://github.com/amarcos20/FCUP-DL-ML2) (Machine Learning II): murmur classification from phonocardiograms, evaluated per patient. My part: I designed the 2D CNN on log-mel spectrograms and tested an early CNN + MLP probability-blending ensemble. The submitted model, a bidirectional GRU, was developed by other members of the group.
-- [AlphaFold 2 vs 3](https://github.com/amarcos20/FFUP-OMICS-ALPHAFOLD) (Omics): comparison of pLDDT, RMSD and TM-score. My part: writing the report and checking the consistency of the values.
-- [Caffeine and Parkinson's disease](https://github.com/amarcos20/FCUP-EPIDEMIOLOGY) (Epidemiology, FCUP/ICBAS): case-control study protocol. I took part in every stage: study design, calculations, writing and presentation.
-- [Drug design: Abl tyrosine kinase inhibitors](https://github.com/amarcos20/FCUP-CADD): docking and ADMET comparison of inhibitors and their modified analogues. My part: analysis of compound 35 (docking pose, distance measurements in PyMOL, SwissADME properties) and a first structural modification guided by our instructor. After correcting the structure used as SwissADME input, the N-OH change raised TPSA from 105 to 116 Å² and left lipophilicity, solubility and structural alerts essentially unchanged.
+- [Heart murmur detection](https://github.com/PedroA35/FCUP-DL-ML2) (Machine Learning II): murmur classification from phonocardiograms, evaluated per patient. My part: I designed the 2D CNN on log-mel spectrograms and tested an early CNN + MLP probability-blending ensemble. The submitted model, a bidirectional GRU, was developed by other members of the group.
+- [AlphaFold 2 vs 3](https://github.com/PedroA35/FFUP-OMICS-ALPHAFOLD) (Omics): comparison of pLDDT, RMSD and TM-score. My part: writing the report and checking the consistency of the values.
+- [Caffeine and Parkinson's disease](https://github.com/PedroA35/FCUP-EPIDEMIOLOGY) (Epidemiology, FCUP/ICBAS): case-control study protocol. I took part in every stage: study design, calculations, writing and presentation.
+- [Drug design: Abl tyrosine kinase inhibitors](https://github.com/PedroA35/FCUP-CADD): docking and ADMET comparison of inhibitors and their modified analogues. My part: analysis of compound 35 (docking pose, distance measurements in PyMOL, SwissADME properties) and a first structural modification guided by our instructor. After correcting the structure used as SwissADME input, the N-OH change raised TPSA from 105 to 116 Å² and left lipophilicity, solubility and structural alerts essentially unchanged.
 - *Staphylococcus aureus* genome assembly and annotation: reproducible pipeline with Illumina, Nanopore and hybrid assemblies. My part: the Nanopore branch (Flye, Medaka) and the report. The repository is private, so I'm happy to walk through it on request.
 
 ## Toolbox
