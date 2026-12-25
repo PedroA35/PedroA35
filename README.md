@@ -50,4 +50,4 @@ I co-founded NUBI, a student-led initiative that connects bioinformatics student
 
 ## Contact
 
-[pedromafonso06@gmail.com](mailto:pedromafonso06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pedro-afonso-282a43294/)
+[pedromafonso06@gmail.com](mailto:pedromafonso06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pm-afonso/)
